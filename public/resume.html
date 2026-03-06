@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Chauhan — Resume</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 10.5pt;
+      color: #1a1a1a;
+      background: #f4f4f5;
+      line-height: 1.45;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 24px auto;
+      background: #fff;
+      box-shadow: 0 4px 32px rgba(0,0,0,0.12);
+      display: grid;
+      grid-template-columns: 68mm 1fr;
+    }
+
+    /* ── Left sidebar ── */
+    .sidebar {
+      background: #18181b;
+      color: #e4e4e7;
+      padding: 28px 20px 28px 22px;
+    }
+
+    .name-block { margin-bottom: 20px; }
+    .name-block h1 { font-size: 19pt; font-weight: 800; color: #fff; line-height: 1.15; }
+    .name-block .role { font-size: 9pt; color: #a1a1aa; margin-top: 4px; letter-spacing: 0.03em; }
+
+    .section-title-side {
+      font-size: 7.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #818cf8;
+      margin-top: 22px;
+      margin-bottom: 10px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #3f3f46;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      font-size: 8.5pt;
+      color: #a1a1aa;
+      margin-bottom: 7px;
+      word-break: break-all;
+    }
+    .contact-item .icon { color: #818cf8; flex-shrink: 0; margin-top: 1px; }
+    .contact-item a { color: #a1a1aa; text-decoration: none; }
+    .contact-item a:hover { color: #c7d2fe; }
+
+    .edu-school { font-size: 9.5pt; font-weight: 700; color: #e4e4e7; margin-bottom: 2px; }
+    .edu-deg { font-size: 8.5pt; color: #a1a1aa; margin-bottom: 2px; }
+    .edu-meta { font-size: 8pt; color: #71717a; }
+    .cgpa { display: inline-block; margin-top: 5px; background: #818cf8; color: #fff; font-size: 8pt; font-weight: 700; padding: 2px 8px; border-radius: 99px; }
+
+    .skill-group { margin-bottom: 11px; }
+    .skill-group-label { font-size: 8pt; font-weight: 700; color: #c7d2fe; margin-bottom: 4px; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+    .skill-tag {
+      background: #27272a;
+      color: #d4d4d8;
+      font-size: 7.5pt;
+      padding: 2px 7px;
+      border-radius: 4px;
+      border: 1px solid #3f3f46;
+    }
+
+    /* ── Right main ── */
+    .main {
+      padding: 28px 26px 28px 24px;
+    }
+
+    .section { margin-bottom: 22px; }
+
+    .section-title-main {
+      font-size: 8pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #4f46e5;
+      margin-bottom: 10px;
+      padding-bottom: 4px;
+      border-bottom: 1.5px solid #e0e7ff;
+    }
+
+    /* Projects */
+    .project { margin-bottom: 16px; }
+    .project-header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .project-name { font-size: 11pt; font-weight: 800; color: #1e1b4b; }
+    .project-link { font-size: 8pt; color: #6366f1; text-decoration: none; flex-shrink: 0; }
+    .project-link:hover { text-decoration: underline; }
+    .project-tagline { font-size: 8.5pt; color: #6b7280; font-style: italic; margin-bottom: 4px; }
+    .project-desc { font-size: 9pt; color: #374151; margin-bottom: 5px; }
+    .bullet-list { padding-left: 14px; margin-bottom: 6px; }
+    .bullet-list li { font-size: 9pt; color: #374151; margin-bottom: 2px; list-style: disc; }
+    .tech-row { display: flex; flex-wrap: wrap; gap: 4px; }
+    .tech-chip {
+      background: #eef2ff;
+      color: #4338ca;
+      font-size: 7.5pt;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 4px;
+      border: 1px solid #c7d2fe;
+    }
+
+    /* Achievements */
+    .achievement { margin-bottom: 6px; }
+    .achievement-title { font-size: 9.5pt; font-weight: 700; color: #1e1b4b; }
+    .achievement-desc { font-size: 8.5pt; color: #6b7280; }
+
+    @media print {
+      body { background: #fff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ── Sidebar ── -->
+  <aside class="sidebar">
+
+    <div class="name-block">
+      <h1>Aryan<br/>Chauhan</h1>
+      <div class="role">Full-Stack Developer &amp; AI Engineer</div>
+    </div>
+
+    <div class="section-title-side">Contact</div>
+    <div class="contact-item"><span class="icon">✉</span><a href="mailto:aryanchauhan31@icloud.com">aryanchauhan31@icloud.com</a></div>
+    <div class="contact-item"><span class="icon">📞</span>+91 8073452017</div>
+    <div class="contact-item"><span class="icon">in</span><a href="https://www.linkedin.com/in/aryanchauhan-2006" target="_blank">linkedin.com/in/aryanchauhan-2006</a></div>
+    <div class="contact-item"><span class="icon">⌥</span><a href="https://github.com/aryanchauhan-alt" target="_blank">github.com/aryanchauhan-alt</a></div>
+    <div class="contact-item"><span class="icon">📍</span>Bangalore, India</div>
+
+    <div class="section-title-side">Education</div>
+    <div class="edu-school">R.V. College of Engineering</div>
+    <div class="edu-deg">B.E. Information Science &amp; Engineering</div>
+    <div class="edu-meta">2024 – 2028 · Bangalore</div>
+    <span class="cgpa">CGPA 9.83 / 10</span>
+
+    <div class="section-title-side">Technical Skills</div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">Languages</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">TypeScript</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">SQL</span>
+        <span class="skill-tag">HTML/CSS</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">Frontend</div>
+      <div class="skill-tags">
+        <span class="skill-tag">React.js</span>
+        <span class="skill-tag">Next.js</span>
+        <span class="skill-tag">Tailwind CSS</span>
+        <span class="skill-tag">Framer Motion</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">Backend</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Spring Boot</span>
+        <span class="skill-tag">FastAPI</span>
+        <span class="skill-tag">REST APIs</span>
+        <span class="skill-tag">WebSockets</span>
+        <span class="skill-tag">JWT Auth</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">AI / ML</div>
+      <div class="skill-tags">
+        <span class="skill-tag">LangChain</span>
+        <span class="skill-tag">LangGraph</span>
+        <span class="skill-tag">RAG</span>
+        <span class="skill-tag">TensorFlow.js</span>
+        <span class="skill-tag">Gemini API</span>
+        <span class="skill-tag">Groq</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">Databases</div>
+      <div class="skill-tags">
+        <span class="skill-tag">PostgreSQL</span>
+        <span class="skill-tag">Supabase</span>
+        <span class="skill-tag">Redis</span>
+        <span class="skill-tag">ChromaDB</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="skill-group-label">DevOps &amp; Tools</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Docker</span>
+        <span class="skill-tag">Vercel</span>
+        <span class="skill-tag">Render</span>
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">OAuth 2.0</span>
+        <span class="skill-tag">Mapbox</span>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ── Main Content ── -->
+  <main class="main">
+
+    <div class="section">
+      <div class="section-title-main">Projects</div>
+
+      <!-- WasteVisionX -->
+      <div class="project">
+        <div class="project-header">
+          <span class="project-name">WasteVisionX</span>
+          <a href="https://github.com/aryanchauhan-alt" class="project-link" target="_blank">github.com/aryanchauhan-alt</a>
+        </div>
+        <div class="project-tagline">AI-powered smart waste management platform</div>
+        <div class="project-desc">
+          Production-grade platform combining multimodal AI, edge inference, and geospatial visualisation to tackle urban waste management.
+        </div>
+        <ul class="bullet-list">
+          <li>Built real-time waste detection using <strong>TensorFlow.js</strong> running fully in-browser (edge AI)</li>
+          <li>Integrated <strong>Gemini multimodal AI</strong> for waste classification and real-time image verification</li>
+          <li>Developed interactive <strong>Mapbox 3D geospatial simulation</strong> for waste flow visualisation</li>
+          <li>Implemented end-to-end <strong>Razorpay payment integration</strong> and full user management</li>
+        </ul>
+        <div class="tech-row">
+          <span class="tech-chip">Next.js 15</span>
+          <span class="tech-chip">TensorFlow.js</span>
+          <span class="tech-chip">Gemini AI</span>
+          <span class="tech-chip">Mapbox</span>
+          <span class="tech-chip">PostgreSQL</span>
+          <span class="tech-chip">Drizzle ORM</span>
+          <span class="tech-chip">Razorpay</span>
+        </div>
+      </div>
+
+      <!-- DoorStep -->
+      <div class="project">
+        <div class="project-header">
+          <span class="project-name">DoorStep</span>
+          <a href="https://github.com/aryanchauhan-alt/DoorStep" class="project-link" target="_blank">github.com/aryanchauhan-alt/DoorStep</a>
+        </div>
+        <div class="project-tagline">Urban Company–style home services marketplace</div>
+        <div class="project-desc">
+          Full-stack service marketplace with enterprise-grade backend — role-based auth, real-time updates, and a containerised microservice-style architecture.
+        </div>
+        <ul class="bullet-list">
+          <li>Designed <strong>role-based JWT authentication</strong> system (customer / service provider / admin)</li>
+          <li>Implemented <strong>real-time booking updates</strong> and status notifications via WebSockets</li>
+          <li>Added <strong>Redis caching layer</strong> for high-throughput API endpoints</li>
+          <li>Containerised entire stack with <strong>Docker Compose</strong> for one-command deployment</li>
+        </ul>
+        <div class="tech-row">
+          <span class="tech-chip">Java Spring Boot</span>
+          <span class="tech-chip">Next.js</span>
+          <span class="tech-chip">PostgreSQL</span>
+          <span class="tech-chip">Redis</span>
+          <span class="tech-chip">WebSockets</span>
+          <span class="tech-chip">JWT</span>
+          <span class="tech-chip">Docker</span>
+        </div>
+      </div>
+
+      <!-- Mindwave AI -->
+      <div class="project">
+        <div class="project-header">
+          <span class="project-name">Mindwave AI</span>
+          <a href="https://github.com/aryanchauhan-alt" class="project-link" target="_blank">github.com/aryanchauhan-alt</a>
+        </div>
+        <div class="project-tagline">Multi-agent mental wellness AI system</div>
+        <div class="project-desc">
+          LLM-powered mental wellness platform featuring a multi-agent architecture, persistent memory, and emotion-aware personalisation across sessions.
+        </div>
+        <ul class="bullet-list">
+          <li>Orchestrated <strong>multi-agent AI pipeline</strong> using LangGraph with specialised agents per task</li>
+          <li>Built <strong>persistent RAG memory</strong> with ChromaDB vector search for cross-session context</li>
+          <li>Developed <strong>emotion analysis pipeline</strong> to personalise LLM responses dynamically</li>
+          <li>Automated background workflows with <strong>n8n</strong> for notifications and scheduling</li>
+        </ul>
+        <div class="tech-row">
+          <span class="tech-chip">FastAPI</span>
+          <span class="tech-chip">LangChain</span>
+          <span class="tech-chip">LangGraph</span>
+          <span class="tech-chip">ChromaDB</span>
+          <span class="tech-chip">Supabase</span>
+          <span class="tech-chip">Groq LLM</span>
+          <span class="tech-chip">n8n</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title-main">Achievements &amp; Activities</div>
+      <div class="achievement">
+        <div class="achievement-title">CGPA 9.83 / 10</div>
+        <div class="achievement-desc">Top academic performance in B.E. Information Science, RVCE (2024–present)</div>
+      </div>
+      <div class="achievement">
+        <div class="achievement-title">Full-Stack AI Product Development</div>
+        <div class="achievement-desc">Independently designed, built, and deployed 3+ production-grade systems combining AI, real-time communication, and geospatial technologies</div>
+      </div>
+      <div class="achievement">
+        <div class="achievement-title">Open Source Contributor</div>
+        <div class="achievement-desc">Active GitHub profile with public repositories across AI/ML, full-stack, and systems programming domains</div>
+      </div>
+    </div>
+
+  </main>
+</div>
+</body>
+</html>
