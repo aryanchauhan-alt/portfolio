@@ -311,7 +311,7 @@ export default function Home() {
           >
             {[
               { icon: <Github className="w-5 h-5" />, href: "https://github.com/aryanchauhan-alt" },
-              { icon: <Linkedin className="w-5 h-5" />, href: "https://www.linkedin.com/in/aryanchauhan-2006" },
+              { icon: <Linkedin className="w-5 h-5" />, href: "www.linkedin.com/in/aryanchauhan2006" },
               { icon: <Mail className="w-5 h-5" />, href: "mailto:aryanchauhan31@icloud.com" },
             ].map(({ icon, href }, i) => (
               <a
@@ -511,7 +511,7 @@ export default function Home() {
                 <Github className="w-5 h-5" /> GitHub Profile
               </a>
               <a
-                href="https://www.linkedin.com/in/aryanchauhan-2006"
+                href="www.linkedin.com/in/aryanchauhan2006"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-xl text-white font-medium transition-all hover:scale-105"
