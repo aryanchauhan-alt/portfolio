@@ -311,7 +311,7 @@ export default function Home() {
           >
             {[
               { icon: <Github className="w-5 h-5" />, href: "https://github.com/aryanchauhan-alt" },
-              { icon: <Linkedin className="w-5 h-5" />, href: "www.linkedin.com/in/aryanchauhan2006" },
+              { icon: <Linkedin className="w-5 h-5" />, href: "https://www.linkedin.com/in/aryanchauhan2006" },
               { icon: <Mail className="w-5 h-5" />, href: "mailto:aryanchauhan31@icloud.com" },
             ].map(({ icon, href }, i) => (
               <a
